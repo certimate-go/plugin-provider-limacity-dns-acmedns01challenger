@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "limacity-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.limacity-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

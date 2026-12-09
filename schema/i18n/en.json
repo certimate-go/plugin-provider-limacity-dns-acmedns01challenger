@@ -1,0 +1,6 @@
+{
+  "plugin.limacity-dns.name": "Lima-City",
+  "plugin.limacity-dns.description": "ACME DNS-01 via Lima-City.",
+  "plugin.limacity-dns.access.apiKey": "The API key",
+  "plugin.limacity-dns.config.httpTimeout": "API request timeout in seconds"
+}

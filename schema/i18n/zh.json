@@ -1,0 +1,6 @@
+{
+  "plugin.limacity-dns.name": "Lima-City",
+  "plugin.limacity-dns.description": "通过 Lima-City 完成 ACME DNS-01 验证。",
+  "plugin.limacity-dns.access.apiKey": "API 密钥",
+  "plugin.limacity-dns.config.httpTimeout": "HTTP 超时"
+}
